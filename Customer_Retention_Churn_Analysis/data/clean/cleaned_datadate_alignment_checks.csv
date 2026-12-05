@@ -1,6 +1,0 @@
-check,% of records
-Usage records dated BEFORE the account signed up,52.8
-Usage records dated BEFORE the subscription started,76.6
-Support tickets dated BEFORE the account signed up,53.8
-Usage dated AFTER the account's first churn (churned accounts),28.0
-Tickets dated AFTER the account's first churn (churned accounts),27.7
