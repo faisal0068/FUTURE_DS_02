@@ -1,0 +1,5 @@
+scenario,monthly_churn_rate,expected_lifetime_months,CLV_revenue
+2023 H1 churn,0.045,22.2,451087.0
+2023 H2 churn,0.056,17.9,363714.0
+2024 H1 churn,0.082,12.2,247894.0
+2024 H2 churn,0.155,6.5,132075.0
