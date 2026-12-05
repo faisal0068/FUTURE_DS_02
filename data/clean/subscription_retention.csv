@@ -1,0 +1,16 @@
+group,months,subs,retention_%
+All paid subscriptions,3,2464,95.94155844155844
+billing_frequency = annual,3,1207,95.52609776304888
+billing_frequency = monthly,3,1257,96.34049323786795
+auto_renew_flag = False,3,508,95.47244094488188
+auto_renew_flag = True,3,1956,96.06339468302659
+All paid subscriptions,6,1527,94.04060248853962
+billing_frequency = annual,6,755,93.90728476821192
+billing_frequency = monthly,6,772,94.17098445595855
+auto_renew_flag = False,6,320,92.1875
+auto_renew_flag = True,6,1207,94.53189726594863
+All paid subscriptions,12,555,90.81081081081082
+billing_frequency = annual,12,281,91.45907473309609
+billing_frequency = monthly,12,274,90.14598540145985
+auto_renew_flag = False,12,108,89.81481481481481
+auto_renew_flag = True,12,447,91.05145413870245

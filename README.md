@@ -73,4 +73,4 @@ jupyter notebook   # run notebooks/01 ... 08 in order
 See `docs/methodology.md` and `docs/findings_log.md` for full detail.
 
 ## Author
-Faisal Khan
+[Your name] | [LinkedIn] | [Email]
